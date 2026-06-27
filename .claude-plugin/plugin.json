@@ -1,0 +1,13 @@
+{
+  "name": "minimalist-entrepreneur-zh",
+  "description": "《极简企业家》（The Minimalist Entrepreneur）中文 Claude Code 技能库。基于 Sahil Lavingia 的同名书籍与开源项目翻译改编，帮助创业者以社区为起点建立可持续盈利的一人公司。",
+  "version": "1.0.0",
+  "author": {
+    "name": "OPC Space（中文改编）",
+    "original": "Sahil Lavingia"
+  },
+  "repository": "https://github.com/opcspace/minimalist-entrepreneur-zh",
+  "original_repository": "https://github.com/slavingia/skills",
+  "license": "MIT",
+  "attribution": "本技能库基于 Sahil Lavingia 的著作《The Minimalist Entrepreneur》及其开源项目 slavingia/skills 翻译改编，遵循 MIT 协议。"
+}
