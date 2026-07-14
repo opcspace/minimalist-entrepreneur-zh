@@ -1,5 +1,9 @@
 # 极简企业家 —— Claude Code 中文技能库
 
+> **项目状态：知识归档 / 维护模式** · 当前版本 `0.1.0` · [路线图](ROADMAP.md) · [更新记录](CHANGELOG.md)
+
+本仓库保留对原项目的中文翻译与改编，主要接受版权、翻译、兼容性和明显错误修正，不作为 OPCspace 新功能的主要孵化仓库。
+
 本仓库是 [slavingia/skills](https://github.com/slavingia/skills) 的中文翻译与改编版本，内容源自 Sahil Lavingia 的著作 [_The Minimalist Entrepreneur_](https://www.minimalistentrepreneur.com/)（《极简企业家》）。
 
 > **引用声明**：所有核心理念、方法论与案例均来自 Sahil Lavingia 及其开源项目，中文内容由 OPC Space 翻译整理，遵循原仓库 MIT 协议。
@@ -78,3 +82,11 @@ git clone https://github.com/opcspace/minimalist-entrepreneur-zh.git ~/.claude/p
 - **协议**：MIT
 
 如需使用英文原版，请访问 [slavingia/skills](https://github.com/slavingia/skills)。
+
+## 贡献与 OPCspace 入口
+
+维护范围见 [CONTRIBUTING.md](CONTRIBUTING.md)。跨项目讨论统一进入 [OPCspace Discussions](https://github.com/orgs/opcspace/discussions)。
+
+- 中文官网：[opcspace.com.cn](https://opcspace.com.cn/)
+- 国际入口：[opcspace.github.io](https://opcspace.github.io/)
+- GitHub 组织：[github.com/opcspace](https://github.com/opcspace)
